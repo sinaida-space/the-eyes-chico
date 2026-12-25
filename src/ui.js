@@ -2,7 +2,7 @@
 const $ = id => document.getElementById(id);
 
 const BOOT_LINES = [
-  'SIN.AI.DA BIOS v5.0 — cold boot',
+  'SINAIDA BIOS v5.0 — cold boot',
   'MEM CHECK ............... 640K OK (nobody will ever need more)',
   'MOUNTING /dev/field ..... OK',
   'GROWING 50 QUESTIONS .... OK',

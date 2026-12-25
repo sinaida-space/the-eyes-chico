@@ -1,6 +1,6 @@
 # the eyes, chico
 
-An interactive web installation by [Sinaida](https://sinaida.eu) · [@sin.ai.da](https://www.instagram.com/sin.ai.da/)
+An interactive web installation by [Sinaida](https://sinaida.eu) · [@theswansarenotwhattheyseem](https://www.instagram.com/theswansarenotwhattheyseem/)
 LIVE VERSION https://the-eyes-chico.sinaida.eu/
 
 A field of eyes, a field of poppies, a glowing figure you steer through it.
